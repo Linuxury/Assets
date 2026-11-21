@@ -10,7 +10,7 @@ change.
 | --- | --- | --- |
 | `Wallpapers/4k/` | 4K wallpapers (laptops, babylinux's desktop) | 457 MB |
 | `Wallpapers/3440x1440/` | Ultrawide wallpapers (linuxury's desktop) | 255 MB |
-| `Wallpapers/PikaOS/` | Wallpapers for Alex's machines | 74 MB |
+| `Wallpapers/PikaOS/` | Wallpapers for alex's machines (child account) | 74 MB |
 | `Fastfetch/<user>/` | Images fastfetch picks from at random, one folder per user (`linuxury`, `babylinux`, `alex`) | 11 MB each |
 | `Avatar/` | Profile photos for the three user accounts | 244 KB |
 | `SteamGridDB/` | Custom Steam cover art and banners | 10 MB |
@@ -53,3 +53,9 @@ change, so batch several files into one push.
 - One image per file, and nothing over 100 MB (GitHub's limit for a single file).
 - Use the numbered names inside `Wallpapers/<size>/` (`4k - 34.jpg`), so new files do not clash.
 - The whole repo is about 840 MB. Replace a file rather than adding near-duplicates.
+
+## License
+
+No license is granted for the files in this repo. The avatars are personal photos, and
+most wallpapers are the work of other artists, so none of it may be reused or
+redistributed. The rename script (`Wallpapers/rename_wallpapers.sh`) may be reused freely.
