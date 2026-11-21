@@ -15,7 +15,6 @@ change.
 | `Avatar/` | Profile photos for the three user accounts | 244 KB |
 | `SteamGridDB/` | Custom Steam cover art and banners | 10 MB |
 | `Minecraft/` | Launcher background art | 540 KB |
-| `flatpaks/` | The Hytale launcher bundle, installed on first login | 11 MB |
 
 `Wallpapers/rename_wallpapers.sh` renames every image in each subfolder to the numbered
 scheme (`4k - 01.jpg`, `PikaOS - 02.png`, ...). Run it from inside `Wallpapers/`. It
@@ -32,7 +31,6 @@ the rebuild and Home Manager links them. That also covers machines without git.
 | `~/Pictures/Avatar` | `Avatar/` |
 | `~/Pictures/Fastfetch` | `Fastfetch/<user>/` |
 | `~/Pictures/SteamGridDB`, `~/Pictures/Minecraft` | the folders of the same name |
-| `~/Documents/assets/flatpaks` | `flatpaks/` |
 
 Wallpapers are different: `~/Pictures/Wallpapers` is a normal, writable folder in each
 user's home. At each rebuild, the wallpapers for that machine (`Wallpapers/4k`,
