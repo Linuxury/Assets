@@ -16,10 +16,6 @@ change.
 | `SteamGridDB/` | Custom Steam cover art and banners | 10 MB |
 | `Minecraft/` | Launcher background art | 540 KB |
 
-`Wallpapers/rename_wallpapers.sh` renames every image directly inside each size folder (not the season folders) to the numbered
-scheme (`4k - 01.jpg`, `PikaOS - 02.png`, ...). Run it from inside `Wallpapers/`. It
-renumbers all of them, so run `git status` afterwards to see what moved.
-
 ## Use
 
 My NixOS config pulls this repo in as a flake input (`assets`, not a flake itself, just
@@ -59,4 +55,4 @@ change, so batch several files into one push.
 
 No license is granted for the files in this repo. The avatars are personal photos, and
 most wallpapers are the work of other artists, so none of it may be reused or
-redistributed. The rename script (`Wallpapers/rename_wallpapers.sh`) may be reused freely.
+redistributed.
