@@ -9,14 +9,14 @@ change.
 | Folder | What it holds | Size |
 | --- | --- | --- |
 | `Wallpapers/4k/` | 4K wallpapers (laptops, babylinux's desktop) | 457 MB |
-| `Wallpapers/3440x1440/` | Ultrawide wallpapers (linuxury's desktop) | 255 MB |
+| `Wallpapers/3440x1440/` | Ultrawide wallpapers (linuxury's desktop), sorted into `Spring/`, `Summer/`, `Fall/` and `Winter/` | 648 MB |
 | `Wallpapers/PikaOS/` | Wallpapers for alex's machines (child account) | 74 MB |
 | `Fastfetch/<user>/` | Images fastfetch picks from at random, one folder per user (`linuxury`, `babylinux`, `alex`) | 11 MB each |
 | `Avatar/` | Profile photos for the three user accounts | 244 KB |
 | `SteamGridDB/` | Custom Steam cover art and banners | 10 MB |
 | `Minecraft/` | Launcher background art | 540 KB |
 
-`Wallpapers/rename_wallpapers.sh` renames every image in each subfolder to the numbered
+`Wallpapers/rename_wallpapers.sh` renames every image directly inside each size folder (not the season folders) to the numbered
 scheme (`4k - 01.jpg`, `PikaOS - 02.png`, ...). Run it from inside `Wallpapers/`. It
 renumbers all of them, so run `git status` afterwards to see what moved.
 
@@ -45,14 +45,15 @@ everyone, or change any other file:
 2. Copy the file in, then `git add`, `git commit` and `git push`.
 3. Run `nru`. It updates every flake input, including this one, and rebuilds.
 
-A machine downloads the whole repo (about 850 MB) the first time, and again after each
+A machine downloads the whole repo (about 1.3 GB) the first time, and again after each
 change, so batch several files into one push.
 
 ## Adding files
 
 - One image per file, and nothing over 100 MB (GitHub's limit for a single file).
 - Use the numbered names inside `Wallpapers/<size>/` (`4k - 34.jpg`), so new files do not clash.
-- The whole repo is about 840 MB. Replace a file rather than adding near-duplicates.
+  Wallhaven downloads keep their `wallhaven-<id>` name, which leads back to the source page.
+- The whole repo is about 1.3 GB. Replace a file rather than adding near-duplicates.
 
 ## License
 
