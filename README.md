@@ -10,7 +10,7 @@ change.
 | --- | --- | --- |
 | `Wallpapers/4k/` | 4K wallpapers (laptops, babylinux's desktop), sorted into the same season folders | 760 MB |
 | `Wallpapers/3440x1440/` | Ultrawide wallpapers (linuxury's desktop), sorted into `Spring/`, `Summer/`, `Fall/` and `Winter/` | 648 MB |
-| `Wallpapers/PikaOS/` | Wallpapers for alex's machines (child account) | 74 MB |
+| `Wallpapers/PikaOS/` | Wallpapers for alex's machines (child account, keep additions child-friendly), sorted into the same season folders | 184 MB |
 | `Fastfetch/<user>/` | Images fastfetch picks from at random, one folder per user (`linuxury`, `babylinux`, `alex`) | 11 MB each |
 | `Avatar/` | Profile photos for the three user accounts | 244 KB |
 | `SteamGridDB/` | Custom Steam cover art and banners | 10 MB |
@@ -45,7 +45,7 @@ everyone, or change any other file:
 2. Copy the file in, then `git add`, `git commit` and `git push`.
 3. Run `nru`. It updates every flake input, including this one, and rebuilds.
 
-A machine downloads the whole repo (about 1.6 GB) the first time, and again after each
+A machine downloads the whole repo (about 1.7 GB) the first time, and again after each
 change, so batch several files into one push.
 
 ## Adding files
@@ -53,7 +53,7 @@ change, so batch several files into one push.
 - One image per file, and nothing over 100 MB (GitHub's limit for a single file).
 - Use the numbered names inside `Wallpapers/<size>/` (`4k - 34.jpg`), so new files do not clash.
   Wallhaven downloads keep their `wallhaven-<id>` name, which leads back to the source page.
-- The whole repo is about 1.6 GB. Replace a file rather than adding near-duplicates.
+- The whole repo is about 1.7 GB. Replace a file rather than adding near-duplicates.
 
 ## License
 
